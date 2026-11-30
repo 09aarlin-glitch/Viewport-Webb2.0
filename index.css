@@ -115,7 +115,7 @@ img {
     max-width: 100%
 	height: auto;
   }
-  Column {
+  column {
     flex-direction: column;
   }
 }
