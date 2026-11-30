@@ -6,6 +6,10 @@ header {
 
 }
 
+* {
+  box-sizing: border-box;
+}
+
 text {
   margin: 5px;
 }
