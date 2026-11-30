@@ -111,6 +111,10 @@ img {
     max-width: 100%;
 	height: auto;
   }
+  gallery-item {
+    max-width: 100%
+	height: auto;
+  }
 }
 
 
