@@ -110,6 +110,7 @@ img {
   img {
     max-width: 100%;
 	height: auto;
+	flex: 100%
   }
   gallery-item {
     max-width: 100%
