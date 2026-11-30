@@ -6,7 +6,9 @@ header {
 
 }
 
-
+text {
+  margin: 5px;
+}
 
 body {
   background-color: #5e6cc4;
