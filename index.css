@@ -33,13 +33,13 @@ p {
 }
 
 .gallery {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center; /* Centrerar bilderna oavsett hur många de är! */
   gap: 20px;
   padding: 20px;
   max-width: 1200px;
   margin: 0 auto;
-  justify-content: center;
 }
 
 div.gallery-item {
