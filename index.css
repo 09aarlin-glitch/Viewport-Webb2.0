@@ -36,11 +36,12 @@ p {
 
 
 .gallery {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
   gap: 20px;
   padding: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
 }
 
 div.gallery-item img {
@@ -104,19 +105,18 @@ img {
   height: auto;
 }
 
-@media (max-width: 700px) {
-  img {
-    max-width: 100%;
-	height: auto;
-	flex: 100%
-  }
-  .gallery-item {
-    max-width: 100%;
-	height: auto;
-  }
-  .column {
-    flex-direction: column;
+@media (max-width: 900px) {
+  .gallery {
+    grid-template-columns: repeat(2, 1fr);
   }
 }
 
+@media (max-width: 600px) {
+  .gallery {
+    grid-template-columns: 1fr;
+  }
+  .column ul {
+    flex-direction: column;
+  }
+}
 
