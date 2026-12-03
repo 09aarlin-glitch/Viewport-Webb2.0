@@ -32,10 +32,6 @@ p {
   
 }
 
-
-
-
-
 .gallery {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
@@ -45,24 +41,18 @@ p {
   margin: 0 auto;
 }
 
-div.gallery-item img {
-  display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 20px;
-  padding: 20px;
-  max-width: 1200px;
+div.gallery-item {
   width: 100%;
-  margin: 0 auto;
+  height: 200px;
+  overflow: hidden;
+  border-radius: 8px;
 }
 
-
-
-div.gallery-item {
-  float: left;
-  width: 300px;
-  height: 200px;
+div.gallery-item img {
+  width: 100%;
+  height: 100%;
   object-fit: cover;
-  border-radius: 8px;
+  display: block;
 }
 
 #overflowTest {
