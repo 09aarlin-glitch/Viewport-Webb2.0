@@ -41,10 +41,7 @@ div.gallery-item {
   
 }
 
-div.gallery-item:hover {
-  border: 1px solid #777;
-  float: left;
-}
+
 
 div.gallery-item img {
   max-width: 100%;
@@ -52,11 +49,7 @@ div.gallery-item img {
   float: left;
 }
 
-div.gallery-item div.desc {
-  padding: 15px;
-  text-align: center;
-  float: left;
-}
+
 
 div.gallery-item {
   left: 30px;
