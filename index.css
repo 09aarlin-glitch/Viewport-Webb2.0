@@ -35,7 +35,7 @@ p {
 .gallery {
   display: flex;
   flex-wrap: wrap;
-  justify-content: center; /* Centrerar bilderna oavsett hur många de är! */
+  justify-content: center;
   gap: 20px;
   padding: 20px;
   max-width: 1200px;
