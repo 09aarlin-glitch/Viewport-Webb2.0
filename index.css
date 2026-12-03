@@ -47,7 +47,7 @@ p {
 }
 
 div.gallery-item {
-  width: calc(25% - 20px);
+  width: calc(35% - 20px);
   overflow: hidden;
   border-radius: 8px;
   aspect-ratio: 1 / 1;
