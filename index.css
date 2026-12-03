@@ -35,12 +35,19 @@ p {
 
 
 
-
+.gallery {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  padding: 20px;
+}
 
 div.gallery-item img {
-  max-width: 100%;
-  height: auto;
-  float: left;
+  width: 300px;
+  height: 200px;
+  overflow: hidden;
+  border-radius: 8px;
 }
 
 
