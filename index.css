@@ -6,16 +6,11 @@ header {
   background-color: #1e2e96;
   padding: 1px;
   text-align: center;
-
-}
-
-div.text {
-  margin: 5px;
-  font-family: "Comic Sans MS", cursive;
 }
 
 div.mc {
   text-align: center;
+  font-family: "Comic Sans MS", cursive;
 }
 
 body {
