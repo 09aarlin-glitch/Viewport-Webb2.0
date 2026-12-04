@@ -103,9 +103,6 @@ img {
 
 img:hover {
   opacity: 1.0;
-  max-width: 110%
-  object-fit: cover;
-  display: block;
 }
 
 @media (max-width: 1000px) {
