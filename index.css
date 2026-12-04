@@ -96,16 +96,14 @@ ul li a:hover {
 }
 
 img {
-  max-width: 90%;
+  max-width: 100%;
   height: auto;
   opacity: 0.9;
-  transition: width 2s;
 }
 
 img:hover {
   opacity: 1.0;
-  max-width: 100%
-  height: auto;
+  width: calc(30% - 20px);
 }
 
 @media (max-width: 1000px) {
