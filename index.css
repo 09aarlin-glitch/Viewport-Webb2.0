@@ -96,7 +96,7 @@ ul li a:hover {
 img {
   max-width: 100%;
   height: auto;
-  opacity: 0.75;
+  opacity: 0.9;
 }
 
 img:hover {
@@ -107,9 +107,6 @@ img:hover {
   div.gallery-item {
     width: calc(40% - 20px);
   }
-  .img {
-	opacity: 1.0;
-  }
 }
 
 @media (max-width: 650px) {
@@ -118,9 +115,6 @@ img:hover {
   }
   .column ul {
     flex-direction: column;
-  }
-  .img {
-	opacity: 1.0;
   }
 }
 
